@@ -1,9 +1,7 @@
-/* Paste the values that Firebase shows you between the quotes, then save.
-   These values are public by design. The rules in Firestore protect the data. */
 self.FIREBASE = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  appId: "",
+  apiKey: "AIzaSyBtEtSLAhhF-_SqjzLNghcbtWgGqNVbDhY",
+  authDomain: "sara-protfolio.firebaseapp.com",
+  projectId: "sara-protfolio",
+  appId: "1:710582640766:web:7b649a94dc23530e50782f",
   owner: "tarawneh.sara06@gmail.com"
 };
